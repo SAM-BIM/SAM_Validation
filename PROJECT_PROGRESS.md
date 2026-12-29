@@ -1,5 +1,14 @@
 # Project Progress - SAM_Validation (2026-Q4)
 
+## Q4 release merged into master (SAM_Validation#18) - 2026-12-29
+
+- **PR/status:** [SAM_Validation#18](https://github.com/SAM-BIM/SAM_Validation/pull/18) merged into `master` at `e03fe48c658f1c6f52c15db96ea462acf2741880` on 2026-12-29.
+- **Work:** promoted `release/2026-Q4` (`070b4702695d1e903730bfbdc8b03e44d64737de`) into `master` with a merge commit. The merge tree equals the release tree.
+- **Decisions:** the release branch is `sow/2026-Q4` without the internal agent and continuity files; other internal-looking documentation is retained, and non-essential documentation housekeeping is deferred to Q1 (owner, 2026-12-29).
+- **Validation:** push-to-`master` runs on the merge commit: [Build (Windows) success](https://github.com/SAM-BIM/SAM_Validation/actions/runs/52546958236).
+- **Remaining gaps:** Not done, as instructed: installer, tags, publication, deployment, quarter freeze, Q1 bootstrap. `sow/2026-Q4` and `release/2026-Q4` are kept.
+- **Follow-up:** none for this merge. Installer, tags and publication remain a separate owner decision.
+
 ## S06 installed-build provenance documentation closeout - 2026-10-20
 
 - Status: SAM-BIM/SAM_Validation#16 (`docs/s06-installed-build-provenance`) was merged into `sow/2026-Q4` as merge commit `e9a83df0c2e1162d0a22eb1e010a508044117e12`. Its parents are base `68eded0060047af714853a02a152fb9c960bfeb1` and approved exact head `ed7a878a993f2052d39d7ee9ba257b25aad40d3b`.
